@@ -47,7 +47,7 @@
   "ios-emoji": {
     "asset": 721911859,
     "base": 71,
-    "count": 24
+    "count": 25
   },
   "metro-launcher": {
     "asset": 721911854,
@@ -62,7 +62,7 @@
   "minecraft-xp": {
     "asset": 721911857,
     "base": 7,
-    "count": 1
+    "count": 2
   },
   "nothing-os-5-enhance": {
     "asset": 721911870,
@@ -87,12 +87,12 @@
   "oneplus-sans": {
     "asset": 721911874,
     "base": 42,
-    "count": 9
+    "count": 10
   },
   "pacman-pill": {
     "asset": 721911855,
     "base": 25,
-    "count": 3
+    "count": 4
   },
   "pixel-launcher": {
     "asset": 721911863,
