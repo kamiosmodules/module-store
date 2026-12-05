@@ -2,12 +2,12 @@
   "axionqs-by-isifat": {
     "asset": 721911875,
     "base": 12,
-    "count": 21
+    "count": 24
   },
   "coloros-fusion": {
     "asset": 721911858,
     "base": 84,
-    "count": 28
+    "count": 29
   },
   "doctor-doom": {
     "asset": 659935965,
@@ -32,12 +32,12 @@
   "flyme-os": {
     "asset": 721911868,
     "base": 58,
-    "count": 9
+    "count": 10
   },
   "hyperos4-glass-forest": {
     "asset": 721911852,
     "base": 49,
-    "count": 53
+    "count": 57
   },
   "inter-font": {
     "asset": 721911869,
@@ -47,7 +47,7 @@
   "ios-emoji": {
     "asset": 721911859,
     "base": 71,
-    "count": 30
+    "count": 32
   },
   "metro-launcher": {
     "asset": 721911854,
@@ -67,7 +67,7 @@
   "nothing-os-5-enhance": {
     "asset": 721911870,
     "base": 25,
-    "count": 26
+    "count": 27
   },
   "nothing-os-5-enhanced": {
     "asset": 710408685,
@@ -97,12 +97,12 @@
   "pixel-launcher": {
     "asset": 721911863,
     "base": 6,
-    "count": 37
+    "count": 38
   },
   "pixelcraft-kamios": {
     "asset": 721911866,
     "base": 14,
-    "count": 2
+    "count": 4
   },
   "spiderverse": {
     "asset": 721911864,
@@ -112,16 +112,16 @@
   "stealth-avionics-theme-by-isifat": {
     "asset": 721911873,
     "base": 28,
-    "count": 13
+    "count": 15
   },
   "volte-rounded-bold": {
     "asset": 721911856,
     "base": 22,
-    "count": 3
+    "count": 4
   },
   "waifu-ui": {
     "asset": 721911849,
     "base": 52,
-    "count": 13
+    "count": 15
   }
 }
