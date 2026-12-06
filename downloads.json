@@ -32,7 +32,7 @@
   "flyme-os": {
     "asset": 721911868,
     "base": 58,
-    "count": 10
+    "count": 11
   },
   "hyperos4-glass-forest": {
     "asset": 721911852,
@@ -52,7 +52,7 @@
   "metro-launcher": {
     "asset": 721911854,
     "base": 91,
-    "count": 10
+    "count": 11
   },
   "minecraft": {
     "asset": 721911848,
@@ -112,7 +112,7 @@
   "stealth-avionics-theme-by-isifat": {
     "asset": 721911873,
     "base": 28,
-    "count": 15
+    "count": 16
   },
   "volte-rounded-bold": {
     "asset": 721911856,
