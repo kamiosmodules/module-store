@@ -87,7 +87,7 @@
   "oneplus-sans": {
     "asset": 721911874,
     "base": 42,
-    "count": 12
+    "count": 13
   },
   "pacman-pill": {
     "asset": 721911855,
@@ -122,6 +122,6 @@
   "waifu-ui": {
     "asset": 721911849,
     "base": 52,
-    "count": 16
+    "count": 17
   }
 }
