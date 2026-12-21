@@ -17,7 +17,7 @@
   "doom-ui": {
     "asset": 721911871,
     "base": 21,
-    "count": 18
+    "count": 19
   },
   "economica-font": {
     "asset": 721911862,
@@ -52,7 +52,7 @@
   "metro-launcher": {
     "asset": 721911854,
     "base": 91,
-    "count": 12
+    "count": 13
   },
   "minecraft": {
     "asset": 721911848,
@@ -82,7 +82,7 @@
   "one-ui": {
     "asset": 721911872,
     "base": 99,
-    "count": 58
+    "count": 59
   },
   "oneplus-sans": {
     "asset": 721911874,
@@ -122,6 +122,6 @@
   "waifu-ui": {
     "asset": 721911849,
     "base": 52,
-    "count": 17
+    "count": 18
   }
 }
