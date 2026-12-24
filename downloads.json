@@ -52,12 +52,12 @@
   "metro-launcher": {
     "asset": 721911854,
     "base": 91,
-    "count": 14
+    "count": 16
   },
   "minecraft": {
     "asset": 721911848,
     "base": 21,
-    "count": 0
+    "count": 1
   },
   "minecraft-xp": {
     "asset": 721911857,
@@ -92,7 +92,7 @@
   "pacman-pill": {
     "asset": 721911855,
     "base": 25,
-    "count": 4
+    "count": 5
   },
   "pixel-launcher": {
     "asset": 721911863,
